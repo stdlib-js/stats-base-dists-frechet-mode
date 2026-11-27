@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-11-27)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`43c84ee`](https://github.com/stdlib-js/stdlib/commit/43c84ee76ddd85a7f290daac4ee37b9c20bf7a01) - **refactor:** use `constants/float64/nan` in `stats/base/dists/frechet/mode` [(#16882)](https://github.com/stdlib-js/stdlib/pull/16882) _(by Razeen Shaheed)_
 -   [`7308864`](https://github.com/stdlib-js/stdlib/commit/7308864112017c94c43d8b10488eb6283e04a6b5) - **test:** migrate `stats/base/dists/frechet/mode` to ULP-based assertions [(#14361)](https://github.com/stdlib-js/stdlib/pull/14361) _(by Philipp Burckhardt)_
 -   [`ac45b11`](https://github.com/stdlib-js/stdlib/commit/ac45b111df7cfa06bf92673d621b6e0d91ec0703) - **refactor:** use `main` as require alias in `stats/base/dists/frechet` [(#12260)](https://github.com/stdlib-js/stdlib/pull/12260) _(by Philipp Burckhardt)_
 -   [`2ab835f`](https://github.com/stdlib-js/stdlib/commit/2ab835f6d0b8721ef7e604d7fdced904bed91443) - **docs:** refactor to use `logEachMap` in examples [(#11485)](https://github.com/stdlib-js/stdlib/pull/11485) _(by Lokesh Ranjan)_
@@ -28,10 +29,11 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Lokesh Ranjan
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Shubham
 
 </section>
